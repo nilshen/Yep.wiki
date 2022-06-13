@@ -1,4 +1,4 @@
-Users
+### Users
 
 | Column Name     	| Data type 	| Details                   	|
 |-----------------	|-----------	|---------------------------	|
@@ -15,3 +15,9 @@ Users
 * index on session_token, unique: true
 * has_many reviews
 * has_many likes
+
+### Reviews
+
+### Likes
+
+### Resturants
