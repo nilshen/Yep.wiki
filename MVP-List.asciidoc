@@ -15,6 +15,4 @@
 6. Search restaurants (06/28/2022, 1 day)
 * Users can search for restaurants through text to see that restaurant's profile
 7. Production README 
-***
 
-***
