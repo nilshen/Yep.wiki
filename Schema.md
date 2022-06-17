@@ -18,6 +18,18 @@
 
 ### Reviews
 
+| Column Name 	| Data type 	| Details                   	|
+|-------------	|-----------	|---------------------------	|
+| id          	| integer   	| not null, primary key     	|
+| body        	| string    	| not null	                |
+| user_id     	| string    	| not null, indexed, foreign Key|
+| created_at  	| string    	| not null                  	|
+| updated_at  	| string    	| not null               	|
+
+user_id references users
+index on user_id
+belongs_to user
+
 ### Likes
 
 ### Resturants
