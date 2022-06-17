@@ -1,5 +1,6 @@
 Welcome to the Yep wiki!
-PH for live link
 
-## # Yep Design Documents
+## Yep Design Documents
+PH for Yep live link
 * [MVP list](https://github.com/nilshen/Yep/wiki/MVP-List)
+* [Schema](https://github.com/nilshen/Yep/wiki/Schema)
