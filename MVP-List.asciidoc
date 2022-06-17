@@ -5,7 +5,7 @@
 * Users can't use certain features without logging in (creating reviews & likes)
 
 ### 3. Business Page - Dashboard and Profile (06/28/2022, 2 day)
-* Users and restaurants have a public profile of their own reviews
+* Restaurants have a public profile of their own reviews and overall ratings
 
 ### 4. Search/filter restaurants (06/29/2022, 1 day)
 * Users can search for restaurants through text to see that restaurant's profile
