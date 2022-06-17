@@ -22,14 +22,40 @@
 |-------------	|-----------	|---------------------------	|
 | id          	| integer   	| not null, primary key     	|
 | body        	| string    	| not null	                |
-| user_id     	| string    	| not null, indexed, foreign Key|
+| rating        | integer    	| not null	                |
+| author_id    	| string    	| not null, indexed, foreign Key|
 | created_at  	| string    	| not null                  	|
 | updated_at  	| string    	| not null               	|
 
-user_id references users
-index on user_id
-belongs_to user
+* author_id references users
+* index on user_id
+* index on rating
+* belongs_to user
 
 ### Likes
 
+| Column Name 	| Data type 	| Details                        	|
+|-------------	|-----------	|--------------------------------	|
+| id          	| integer   	| not null, primary key          	|
+| liker_id     	| integer   	| not null, indexed, foreign key 	|
+| comment_id  	| integer   	| not null, indexed, foreign key 	|
+| created_at  	| datetime  	| not null                       	|
+| updated_at  	| datetime  	| not null                       	|
+
+* liker_id references users
+* comment_id references comments
+* index on [:comment_id, :liker_id], unique: true
+* belongs_to comment
+* belongs_to user
+
 ### Resturants
+| Column Name 	| Data type 	| Details                        	|
+|-------------	|-----------	|--------------------------------	|
+| id          	| integer   	| not null, primary key          	|
+| comment_id  	| integer   	| not null, indexed, foreign key 	|
+| created_at  	| datetime  	| not null                       	|
+| updated_at  	| datetime  	| not null                       	|
+
+* comment_id references comments
+* index on comment_id
+* has many comments
