@@ -22,4 +22,4 @@
 
 ### 7. Production README (06/30/2022)
 
-(Bonus features: add owner login for restaurant management, response to user comments. add favorite feature so user can favorite and bookmark restaurants).
+(Bonus features: add owner login for restaurant management, response to user comments. Add favorite feature so user can favorite and bookmark restaurants).
