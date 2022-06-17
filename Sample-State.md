@@ -1,4 +1,4 @@
-{
+* {
   entities: {
     comments: {
       1: {
