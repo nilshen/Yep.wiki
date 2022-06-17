@@ -1,40 +1,32 @@
-PH for Sample
-
 {
   entities: {
-    chirps: {
+    comments: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
+        body: "taste good, portion is good",
         authorId: 11,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
+        body: "taste bad, portion is small too",
         authorId: 25,
       },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
-      }
     },
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",       
+        username: "nycfoodie",       
       },
       25: {
         id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        username: "exploreNYC",
       }
     },
     likes: {
         1: {
            id: 1, 
            userId: 2,
-           chirpId: 1
+           commentId: 1
         }
     }
   },
@@ -44,7 +36,7 @@ PH for Sample
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    chirpForm: ["Comment body cannot be blank"],
   },
   session: { currentUserId: 25 }
 }
