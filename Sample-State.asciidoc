@@ -25,7 +25,7 @@
      likes: {
          1: {
             id: 1, 
-            userId: 2,
+            likerId: 2,
             commentId: 1
          }
      }
