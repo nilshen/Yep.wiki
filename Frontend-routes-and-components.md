@@ -1,19 +1,20 @@
 * /
-homepage
+  * homepage
 * /login
-SessionForm
+  * SessionForm
 * /signup
-SessionForm
+  * SessionForm
 * /feed
-CommentIndex
-CommentIndexItem
+  * CommentIndex
+    * CommentIndexItem
+
 * /users/:userId
-ProfileComponent
-CommentIndex
-CommentIndexItem
+  * ProfileComponent
+  * CommentIndex
+    * CommentIndexItem
 * /comments/new
-CommentForm
-* /comments/:commentId
-CommentShow
+  * CommentForm
+* /comments/:commented
+  * CommentShow
 * /comments/:commentId/edit
-CommentForm
+  * CommentForm
