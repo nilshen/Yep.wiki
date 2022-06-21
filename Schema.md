@@ -50,10 +50,12 @@
 | Column Name 	| Data type 	| Details                        	|
 |-------------	|-----------	|--------------------------------	|
 | id          	| integer   	| not null, primary key          	|
+| name        	| string   	| not null, indexed          	|
 | comment_id  	| integer   	| not null, indexed, foreign key 	|
 | created_at  	| datetime  	| not null                       	|
 | updated_at  	| datetime  	| not null                       	|
 
 * comment_id references comments
+* index on name
 * index on comment_id
 * has many comments
