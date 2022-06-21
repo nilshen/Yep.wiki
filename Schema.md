@@ -19,10 +19,10 @@
 | Column Name 	| Data type 	| Details                   	|
 |-------------	|-----------	|---------------------------	|
 | id          	| integer   	| not null, primary key     	|
-| body        	| string    	| not null	                |
-| rating        | integer    	| not null	                |
 | author_id    	| integer    	| not null, indexed, foreign Key|
 | restaurant_id | integer    	| not null, indexed, foreign Key|
+| body        	| string    	| not null	                |
+| rating        | integer    	| not null	                |
 | created_at  	| string    	| not null                  	|
 | updated_at  	| string    	| not null               	|
 
