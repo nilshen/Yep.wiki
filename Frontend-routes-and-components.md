@@ -1,20 +1,20 @@
 * /
-  * homepage
+  * Homepage
+
 * /login
   * SessionForm
 * /signup
   * SessionForm
-* /feed
-  * CommentIndex
-    * CommentIndexItem
 
-* /users/:userId
-  * ProfileComponent
-  * CommentIndex
-    * CommentIndexItem
-* /comments/new
-  * CommentForm
-* /comments/:commented
-  * CommentShow
-* /comments/:commentId/edit
-  * CommentForm
+
+* /restaurants
+  * RestaurantIndex
+* /restaurants/:restaurantId
+  * RestaurantShowPage
+* /restaurants/search/:query
+  * SearchForm
+
+* /restaurants/:restaurantId/reviews/new
+  * CreateReviewForm
+* /restaurants/:restaurantId/reviews/:reviewId/edit
+  * EditReviewForm
