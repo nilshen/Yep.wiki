@@ -21,7 +21,8 @@
 | id          	| integer   	| not null, primary key     	|
 | body        	| string    	| not null	                |
 | rating        | integer    	| not null	                |
-| author_id    	| string    	| not null, indexed, foreign Key|
+| author_id    	| integer    	| not null, indexed, foreign Key|
+| restaurant_id | integer    	| not null, indexed, foreign Key|
 | created_at  	| string    	| not null                  	|
 | updated_at  	| string    	| not null               	|
 
@@ -50,7 +51,7 @@
 | Column Name 	| Data type 	| Details                        	|
 |-------------	|-----------	|--------------------------------	|
 | id          	| integer   	| not null, primary key          	|
-| name        	| string   	| not null, indexed          	|
+| name        	| string   	| not null, indexed          	        |
 | comment_id  	| integer   	| not null, indexed, foreign key 	|
 | created_at  	| datetime  	| not null                       	|
 | updated_at  	| datetime  	| not null                       	|
@@ -59,3 +60,4 @@
 * index on name
 * index on comment_id
 * has many comments
+* location to be added
