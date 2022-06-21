@@ -27,6 +27,7 @@
 | updated_at  	| string    	| not null               	|
 
 * author_id references users
+* restaurant_id references restaurants
 * index on user_id
 * index on rating
 * belongs_to user
@@ -52,12 +53,9 @@
 |-------------	|-----------	|--------------------------------	|
 | id          	| integer   	| not null, primary key          	|
 | name        	| string   	| not null, indexed          	        |
-| comment_id  	| integer   	| not null, indexed, foreign key 	|
 | created_at  	| datetime  	| not null                       	|
 | updated_at  	| datetime  	| not null                       	|
 
-* comment_id references comments
+
 * index on name
-* index on comment_id
-* has many comments
-* location to be added
+* location and other info to be added
